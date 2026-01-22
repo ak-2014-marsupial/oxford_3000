@@ -1,3 +1,4 @@
+# A2
 | | |
 |---|--|
 | **ABILITY**, *(n.)*<br>[/əˈbɪləti/]<br>*здатність, вміння* | `The fact that somebody/something is able to do something.`<br>1. She has a remarkable ability to survive in difficult conditions.<br>2. A levels are a test of academic ability. |

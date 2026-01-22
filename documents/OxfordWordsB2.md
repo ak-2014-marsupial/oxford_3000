@@ -1,3 +1,4 @@
+# B2
 | | |
 |---|--|
 | **ABANDON**, *(v.)*<br>[/əˈbændən/]<br>*залишати, покидати* | `To leave a person, place, or thing that you are responsible for.`<br>1. They had to abandon the car in the snow.<br>2. The child was abandoned by his parents. |

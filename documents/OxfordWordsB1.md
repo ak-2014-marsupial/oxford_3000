@@ -1,3 +1,4 @@
+# B1
 | | |
 |---|--|
 | **ABSOLUTELY**, *(adv.)*<br>[/ˌæbsəˈluːtli/]<br>*абсолютно, цілком* | `Completely; used to emphasize that something is true.`<br>1. You are absolutely right.<br>2. I absolutely refuse to go there. |
