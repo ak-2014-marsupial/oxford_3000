@@ -1,0 +1,17 @@
+{
+  "name": "oxford_3000",
+  "homepage": "https://ak-2014-marsupial.github.io/oxford_3000",
+  "version": "1.0.0",
+  "description": "monolanguage Oxford 3000",
+  "main": "Readme.md",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "linux",
+    "cli",
+    "commands"
+  ],
+  "author": "andrew",
+  "license": "ISC"
+}
