@@ -25,3 +25,9 @@
 4. Визначення з Oxford Learner's Dictionary
 5. Контекст (мінімум 2 приклади речень)
 
+
+## Додатково
+
+[посилання на список Oxford 3000](https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000)
+
+[Опис проекту Oxford 3000 Personalizer ](documents/Oxford3000Personalizer.md)
